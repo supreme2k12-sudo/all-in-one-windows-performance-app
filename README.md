@@ -1,0 +1,10 @@
+- Made for Competetive Gaming
+- Only tested with AMD CPU and NVIDIA GPU and Windows11
+- MeasureKit only works with Process Lasso installed.
+- Debloat recommend after freshinstall.
+- to measure overall impact of the changes, run test with CapFrameX before and after ( 1x no movement; 1x with movement ) 2 before and 2 after, total of 4 Captures. 
+- Stutter should be without movement 100% and with movement maximum 0,1% stutter.
+- Frames should be all blue, if not nvidia or ingame settings are not optimal.
+- be careful, dont use blind all function that are not recommend for you. 
+- this app is for helping people who struggle with performance issues or high end systems with stutter issues.
+- Verify SHA256SUM, if not matching -> delete all data immediatly and run virus removal tools.
